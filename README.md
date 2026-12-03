@@ -1,8 +1,8 @@
-# Hi 👋, I'm 杨嘉林（Jalen-Yang）
+# Hi 👋, I'm 杨嘉林（Jaelin-Yang）
 
 ### 前端开发工程师 · 8 年经验
 
-[![GitHub](https://img.shields.io/badge/GitHub-Acg--liny-181717?logo=github&logoColor=white)](https://github.com/Acg-liny)
+[![GitHub](https://img.shields.io/badge/GitHub-Jaelin--Yang-181717?logo=github&logoColor=white)](https://github.com/Jaelin-Yang)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![AI 工作流](https://img.shields.io/badge/AI-多智能体工作流-8A2BE2)](#-ai-工程化)
@@ -80,11 +80,11 @@
 ## 📈 GitHub Stats
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Acg-liny&show_icons=true&theme=tokyonight" alt="Acg-liny stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Acg-liny&layout=compact&theme=tokyonight" alt="Acg-liny top langs" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Jaelin-Yang&show_icons=true&theme=tokyonight" alt="Jaelin-Yang stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaelin-Yang&layout=compact&theme=tokyonight" alt="Jaelin-Yang top langs" />
 </p>
 
 ## 📫 联系我
 
 - 📧 Email：1401736929@qq.com
-- 🔗 GitHub：[github.com/Acg-liny](https://github.com/Acg-liny)
+- 🔗 GitHub：[github.com/Jaelin-Yang](https://github.com/Jaelin-Yang)
