@@ -1,6 +1,6 @@
 # Hi 👋, I'm 杨嘉林（Jaelin-Yang）
 
-### 前端开发工程师 · 8 年经验
+### 前端开发工程师
 
 [![GitHub](https://img.shields.io/badge/GitHub-Jaelin--Yang-181717?logo=github&logoColor=white)](https://github.com/Jaelin-Yang)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
